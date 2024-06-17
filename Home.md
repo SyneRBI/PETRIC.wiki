@@ -23,7 +23,7 @@ In addition, the highest ranked 3 teams that provide an open-source solution wil
 
 ### Data
 
-At the start of the challenge, we will provide example data of a small set of phantoms for participants to use for the development of their methods (we will aim for 3 different types of phantoms from 2-3 scanners -> 6 datasets). The data used for the actual competition and scoring of the different algorithms will be acquired after the end of the challenge at different sites including both Siemens and GE clinical scanners. This minimizes the bias towards a certain vendor or scanner model. In addition, this ensures that also groups involved in the organisation of the challenge can participate because at the time of the challenge, nobody has access to the final ground truth data. **We welcome sites to provide acquired raw data for the final testing** (together with Regions of Interest) in order to enlarge the database, see the Appendix. All phantom data will be made publicly available after the challenge. Due to difficulties with organising data sharing agreements, we will not include patient data in the current challenge.
+At the start of the challenge, we will provide example data of a small set of phantoms for participants to use for the development of their methods (we will aim for 3 different types of phantoms from 2-3 scanners -> 6 datasets). The data used for the actual competition and scoring of the different algorithms will be acquired after the end of the challenge at different sites including both Siemens and GE clinical scanners. This minimizes the bias towards a certain vendor or scanner model. In addition, this ensures that also groups involved in the organisation of the challenge can participate because at the time of the challenge, nobody has access to the final ground truth data. **We welcome sites to provide acquired raw data for the final testing** (together with Regions of Interest) in order to enlarge the database, see the [[dedicated page with more information | Information-for-contributors-of-phantom-data-for-PETRIC]]. All phantom data will be made publicly available after the challenge. Due to difficulties with organising data sharing agreements, we will not include patient data in the current challenge.
 
 ### Timeline
 
@@ -40,7 +40,7 @@ The spirit of the competition is that the algorithm is a general-purpose algorit
 
 ### Steering Committee
 
-Steering Panel of CCP SyneRBI
+[Steering Panel of CCP SyneRBI](https://www.ccpsynerbi.ac.uk/wp-content/uploads/2023/09/CCPSyneRBI_SP_Membership_Sep2023.pdf)
 
 ## Detail on example script, submission procedure and metrics
 
