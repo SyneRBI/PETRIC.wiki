@@ -13,7 +13,7 @@ In the spirit of open science, all competitors who want to win cash prizes must 
 
 ### Awards
 
-The 3 teams that obtain the highest ranking will present their contributions at a workshop on Advanced Image Reconstruction Algorithms to be held in conjunction with the IEEE MIC 2024. Travel and subsistence will be covered for up to 2 participants per winning team. Online participation to the workshop will be possible.
+The 3 teams that obtain the highest ranking will present their contributions at a workshop on Advanced Image Reconstruction Algorithms to be held in conjunction with the [IEEE MIC 2024](https://nssmic.ieee.org/2024/). Travel and subsistence will be covered for up to 2 participants per winning team. Online participation to the workshop will be possible.
 
 In addition, the highest ranked 3 teams that provide an open-source solution will get a monetary award for the whole group:
 
@@ -32,7 +32,7 @@ At the start of the challenge, we will provide example data of a small set of ph
 - Finish: PETRIC closes on 30 September 2024 23:59 (GMT). Only submissions that fulfil the requirements listed below will be accepted.
 - Last date to make repository open access to qualify for monetary award: 14 October 2024 23:59 (GMT).
 - Announcement of final ranking: 15 October 2024.
-- Workshop at IEEE MIC: 2 November 2024
+- [IEEE MIC 2024](https://nssmic.ieee.org/2024/program/#workshops): 2 November 2024
 
 ### Spirit of the competition
 
@@ -160,7 +160,7 @@ determined.
 
 ## Summary
 
-- Prizes are available for the top ranked 3 teams.
+- Prizes are available for the top ranked 3 teams who make their code publicly available.
 - Submitted algorithms may use 1 GB amount of data included in the repository
 - Submissions need to be based on SIRF and use Python
 - Submissions are via a private GitHub repository
