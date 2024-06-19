@@ -141,7 +141,7 @@ Every phantom dataset will be complemented by
 
 ROI calculations
 
-- $RMSE(W)$: Root mean squared error of $c$ with respect to the
+- $RMSE(W)$: Voxel-wise root mean squared error of $c$ with respect to the
   reference $r$ computed in region $W$ (similar for region $B$)
 
 - $MEAN\left( c; R_{i} \right)$: ROI mean for region $R_{i}$ computed
