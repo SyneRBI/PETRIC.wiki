@@ -159,6 +159,14 @@ determined.
 
 - $\frac{\left| MEAN\left( c; R_{i} \right) - MEAN\left( r; R_{i} \right) \right|}{MEAN(r; B)} < 0.01$
 
+## Reference algorithm
+
+As our reference algorithm we use BSREM (Block-sequential regularized expectation maximization). This provides high image quality but unfortunately requires a high number of iterations. An example demonstrating PET image reconstruction with BSREM using SIRF can be found in this [notebook](https://github.com/SyneRBI/SIRF-Contribs/blob/master/src/notebooks/BSREM_illustration.ipynb).
+
+## Example submission
+
+To help you get started we have already created an example [submission](link). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC. 
+
 ## Summary
 
 - Prizes are available for the top ranked 3 teams who make their code publicly available.
