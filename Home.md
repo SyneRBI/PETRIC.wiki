@@ -165,7 +165,7 @@ As our reference algorithm we use BSREM (Block-sequential regularized expectatio
 
 ## Example submission
 
-To help you get started we have already created an example [submission](link). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC. 
+To help you get started we have already created an example [submission](Edos link). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC. 
 
 ## Summary
 
