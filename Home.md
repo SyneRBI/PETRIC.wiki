@@ -29,7 +29,7 @@ At the start of the challenge, we will provide example data of a small set of ph
 ### Timeline
 
 <!-- TODO: "exact time TBC" -->
-- Start: PETRIC starts second half of June (exact time TBC). Example code and datasets will be available from this point at https://github.com/SyneRBI/PETRIC.
+- Start: PETRIC started on 28 June 2024. Example code and datasets will be available from this point at https://github.com/SyneRBI/PETRIC.
 - Finish: PETRIC closes on 30 September 2024 23:59 (GMT). Only submissions that fulfil the requirements listed below will be accepted.
 - Last date to make repository open access to qualify for monetary award: 14 October 2024 23:59 (GMT).
 - Announcement of final ranking: 15 October 2024.
