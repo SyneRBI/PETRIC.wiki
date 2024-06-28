@@ -165,7 +165,7 @@ As our reference algorithm we use a modified version of BSREM (Block-sequential 
 
 ## Example submission
 
-To help you get started we have already created an example [submission](Edos link). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC. 
+To help you get started we have already created an example [submission](https://github.com/SyneRBI/PETRIC/blob/main/main.py). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC. 
 Check our [page with more information on the software available](Further-information-on-SIRF-and-PET-image-reconstruction).
 
 ## Summary
