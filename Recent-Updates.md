@@ -2,6 +2,6 @@ Here you find the recent updates of our challenge:
 
 ### June 28
 * The registration for the challenge has opened! Join now!
-* There are three datasets available. They do not have any region-of-interest yet but these will be added soon. More datasets will follow.
+* There are currently three datasets available on https://petric.tomography.stfc.ac.uk/data. They do not have any region-of-interests nor the reference image yet but these will be added soon. More datasets will follow.
 * We have not yet created a final release of SIRF for the challenge. Therefore, if you want to get going, use the `edge` or `edge-gpu` Docker build. When building manually, use the `master` branch of the SIRF-SuperBuild.
-* While we have defined the metrics for evaluation (see the main page), the final thresholds used in the competition will be provided in the following weeks. 
+* While we have defined the metrics for evaluation (see the [[main wiki page| Home]]), the final thresholds used in the competition will be provided in the following weeks. 
