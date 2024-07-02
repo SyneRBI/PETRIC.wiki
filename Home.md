@@ -75,7 +75,7 @@ Among all entries we will determine the fastest algorithm to reach target image 
 
 The optimisation problem is a maximum a-posteriori estimate (MAP) using the smoothed relative difference prior (RDP), i.e.
 
-$$\widehat{x} = \underset{x}{argmax}{\ L(x) - R(x)}$$
+$$\widehat{x} = \underset{x >= 0}{argmax}{\ L(x) - R(x)}$$
 
 (Note that SIRF defines the objective function as above, but CIL algorithms minimise a function). The log-likelihood (up to terms independent of the image) is
 
