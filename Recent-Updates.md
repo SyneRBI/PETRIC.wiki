@@ -5,3 +5,7 @@ Here you find the recent updates of our challenge:
 * There are currently three datasets available on https://petric.tomography.stfc.ac.uk/data. They do not have any region-of-interests nor the reference image yet but these will be added soon. More datasets will follow.
 * We have not yet created a final release of SIRF for the challenge. Therefore, if you want to get going, use the `edge` or `edge-gpu` Docker build. When building manually, use the `master` branch of the SIRF-SuperBuild.
 * While we have defined the metrics for evaluation (see the [[main wiki page| Home]]), the final thresholds used in the competition will be provided in the following weeks. 
+
+### July 02
+* NeuroLF data has been corrected. Headers for all `OSEM_image.hv` are now more complete.
+* `edge-gpu` image now has the CUDA version of parallelproj (previous version was using the CPU version, which is a lot slower)
