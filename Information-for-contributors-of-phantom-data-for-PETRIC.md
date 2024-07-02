@@ -67,15 +67,15 @@ Please organise in different folders as follows:
 - `VOIs/`  
   VOIs need to be supplied if at all possible. Ideally they are given as
   images in exact same dimensions/voxel-size as the scanner
-  reconstruction (Nifti or STIR Interfile format) with “label indices”:
+  reconstruction (Nifti or STIR Interfile format), one file for each VOI:
 
-  - 1: roughly whole phantom (can be a bit larger/smaller)
+  - `VOI_whole.*`: roughly whole phantom (can be a bit larger/smaller)
 
-  - 2: background VOI (in region of uniform activity (strictly positive)
+  - `VOI_background.*`: background VOI (in region of uniform activity (strictly positive))
 
-  - 3: interesting VOI 1
+  - `VOI_1.*`: interesting VOI 1
 
-  - 4: interesting VOI 2
+  - `VOI_2.*`: interesting VOI 2
 
    This can be done in ITKsnap or similar, or programmatically via SIRF,
    e.g. as in the [contributed example for how the VOIs for the NEMA IQ phantom can be
@@ -158,15 +158,15 @@ z-filter)
 
 Some text on how VOIs were determined etc
 
-### VOI 1: whole phantom
+### VOI_whole: whole phantom
 
 Something here
 
-### VOI 2: background
+### VOI_background: background
 
 Something here
 
-### VOI 3: white matter region
+### VOI_1: white matter region
 
 Something here
 ```
