@@ -1,6 +1,21 @@
-## Metric
+## SIRF, STIR and CIL versions etc
 
-The metrics used in the challenge are available from the following repository:
-https://github.com/TomographicImaging/Hackathon-000-Stochastic-QualityMetrics
+See [our README](https://github.com/SyneRBI/PETRIC?tab=readme-ov-file#organiser-setup) for instructions.
 
-Once cloned, you should install it with `pip install .`
+## Metrics
+
+The metrics used in the challenge are implemented in `petric.py`, look for `QualityMetrics`.
+
+## Projectors, objective functions and priors
+
+### Data-fit terms
+
+You have to use `sirf.STIR.AcquisitionModelUsingParallelproj`. The provided examples provide a few ways how you can implement the data-fit part of the algorithm, e.g. directly in terms of the acquisition model, or SIRF objective functions. You could even use the CIL `KullbackLeibler` class.
+
+Note that while SIRF acquisition models for PET allow you to forward/back project only a subset of the data, this is sub-optimal for `sirf.STIR.AcquisitionModelUsingParallelproj`. All examples are therefore written in terms of subsets of data.
+
+In this Challenge, settings for "span" (or axial compression), view or TOF mashing are determined by the data as provided by the vendor. Of course, feel free to apply any data reductions yourself (`sirf.STIR.AcquisitionData.rebin` would be handy for that), but remember that the reference solution is computed from the original data.
+
+### Prior
+
+You have to use `sirf.STIR.CudaRelativeDifferencePrior` (if your test system doesn't have CUDA, you can use `sirf.STIR.RelativeDifferencePrior` instead, with equivalent results). Parameters of the prior are fixed (use `data = get_data()` and `data.prior`). 
