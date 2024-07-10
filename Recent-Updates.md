@@ -9,3 +9,9 @@ Here you find the recent updates of our challenge:
 ### July 02
 * NeuroLF data has been corrected. Headers for all `OSEM_image.hv` are now more complete.
 * `edge-gpu` image now has the CUDA version of parallelproj (previous version was using the CPU version, which is a lot slower)
+
+### July 10
+* reference images and VOIs have been added for the NeuroLF and mMR datasets
+* `petric.QualityMetrics` implement the metrics as a callback. These are now added to the leaderboard.
+* `edge-gpu` image now has a CUDA version of RelativeDifferencePrior (previous version was using the CPU version, which is a lot slower).
+* `petric.get_data` now returns VOIs, and uses the CUDA RelativeDifferencePrior if it's available.
