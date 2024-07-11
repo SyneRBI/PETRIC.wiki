@@ -10,7 +10,7 @@ The metrics used in the challenge are implemented in `petric.py`, look for `Qual
 
 ### Data-fit terms
 
-You have to use `sirf.STIR.AcquisitionModelUsingParallelproj`. The provided examples provide a few ways how you can implement the data-fit part of the algorithm, e.g. directly in terms of the acquisition model, or SIRF objective functions. You could even use the CIL `KullbackLeibler` class.
+You have to use `sirf.STIR.AcquisitionModelUsingParallelproj`. The provided examples provide a few ways how you can implement the data-fit part of the algorithm, e.g. directly in terms of the acquisition model, or SIRF objective functions via `sirf.STIR.make_Poisson_loglikelihood`. You could even use the CIL `KullbackLeibler` class. Note that when using the SIRF objective function, its `set_up()` call includes computing the "sensitivity" (backproj of 1), which is then accessible via `get_subset_sensitivity(0)`.
 
 Note that while SIRF acquisition models for PET allow you to forward/back project only a subset of the data, this is sub-optimal for `sirf.STIR.AcquisitionModelUsingParallelproj`. All examples are therefore written in terms of subsets of data.
 
