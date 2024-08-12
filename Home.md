@@ -168,7 +168,7 @@ To help you get started we have already created an example [submission](https://
 Check our [page with more information on the software available](Further-information-on-SIRF-and-PET-image-reconstruction).
 
 ## Support
-- Please regularly check [[this page with current status and updates||Recent-Updates]].
+- Please regularly check [[this page with current status and updates | Recent-Updates]].
 - If you have SIRF or PETRIC questions, you could join our Discord server ([invitation link](https://discord.gg/kCBjPrHZzH)).
 - For problems with our set-up, please create an "Issue" on https://github.com/SyneRBI/PETRIC/issues. 
 
