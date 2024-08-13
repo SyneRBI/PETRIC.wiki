@@ -4,9 +4,9 @@
 >
 > Technical support (CoSeC, UKRI STFC): Casper da Costa-Luis, Edoardo Pasca
 
-## Overall description 
+## Overall description
 
-We are organising the PET Rapid Image Reconstruction Challenge (PETRIC) which will run over the summer 2024 (mid June to 30 September). Its primary aim is to stimulate research into the development of fast PET image reconstruction algorithms applicable to real world data. Motivated by the success of the clinical translation of regularised image reconstruction in PET and other modalities, the challenge will focus on a smoothed version of the relative difference prior [1]. The participants will have access to a sizeable set of phantom data acquired on a range of clinical scanners. The main task for the participants of the challenge will be to reach a solution which is close to the converged image (e.g. in terms of mean ROI SUV) as quickly as possible (as measured in terms of computation time). This task will therefore require a balance between algorithm design and implementation optimisation. An example solution which reaches the target converged image but takes a long time will be provided at the beginning of the challenge. The PET raw data will be pre-processed to enable researchers to take part even if they have little experience in handling real world data. Open-source software (SIRF [2], STIR [3], CIL [4]) will be provided to develop and test the algorithms. Implementations **must** use a given SIRF projector (together with provided multiplicative and additive projection data) such that reconstructed image quality and timing performance only depends on the reconstruction algorithm.
+We are organising the PET Rapid Image Reconstruction Challenge (PETRIC) which will run over the summer 2024 (mid June to 30 September). Its primary aim is to stimulate research into the development of fast PET image reconstruction algorithms applicable to real world data. Motivated by the success of the clinical translation of regularised image reconstruction in PET and other modalities, the challenge will focus on a smoothed version of the relative difference prior [1]. The participants will have access to a sizeable set of phantom data acquired on a range of clinical scanners. The main task for the participants of the challenge will be to reach a solution which is close to the converged image (e.g. in terms of mean VOI SUV) as quickly as possible (as measured in terms of computation time). This task will therefore require a balance between algorithm design and implementation optimisation. An example solution which reaches the target converged image but takes a long time will be provided at the beginning of the challenge. The PET raw data will be pre-processed to enable researchers to take part even if they have little experience in handling real world data. Open-source software (SIRF [2], STIR [3], CIL [4]) will be provided to develop and test the algorithms. Implementations **must** use a given SIRF projector (together with provided multiplicative and additive projection data) such that reconstructed image quality and timing performance only depends on the reconstruction algorithm.
 
 In the spirit of open science, all competitors who want to win cash prizes must make their GitHub repositories publicly available under an open-source license fulfilling the [OSI definition](https://opensource.org/osd/) after the challenge. However, to foster inclusivity we also welcome participation without making their code open access (see below for more details). Teams will be required to submit a maximum 1000 word abstract describing their algorithm.
 
@@ -125,38 +125,25 @@ with
 
 ## Metrics and thresholds
 
-Every phantom dataset will be complemented by
+Each dataset contains:
 
-- One or more ROIs for “objects of interest” (e.g. “tumours”, “spheres”,
-  “white/grey matter”) $R_{i}$
+- $r$: (converged BSREM) reference image
+- $W$: (marginally eroded) whole object VOI (volume of interest)
+- $B$: background VOI
+- $R_i$: one or more VOIs (“tumours”, “spheres”, “white/grey matter”, etc.)
 
-- One “background ROI” $B$
+metric calculations:
 
-- One “whole phantom ROI” (marginally eroded) $W$
+- whole object RMSE: $\frac{RMSE(\theta; W)}{MEAN(r; B)} < 0.1$
+- background RMSE: $\frac{RMSE(\theta; B)}{MEAN(r; B)} < 0.05$
+- VOI AEM (absolute error of the mean): $\frac{\left|MEAN(\theta; R_i) - MEAN(r; R_i)\right|}{MEAN(r; B)} < 0.01$
 
-- $r$: reference image (converged BSREM)
+where:
 
-- $c$: candidate reconstructed image
-
-ROI calculations
-
-- $RMSE(W)$: Voxel-wise root mean squared error of $c$ with respect to the
-  reference $r$ computed in region $W$ (similar for region $B$)
-
-- $MEAN\left( c; R_{i} \right)$: ROI mean for region $R_{i}$ computed
-  for image $c$ (similar for region $B$ and reference $r$)
-
-All metrics are related to how close they are to the reference value,
-normalised by the mean of the background region.
-
-Please note that exact values of the thresholds are still to be
-determined.
-
-- $\frac{RMSE(W)}{MEAN(r; B)} < 0.1$
-
-- $\frac{RMSE(B)}{MEAN(r; B)} < 0.05$
-
-- $\frac{\left| MEAN\left( c; R_{i} \right) - MEAN\left( r; R_{i} \right) \right|}{MEAN(r; B)} < 0.01$
+- $\theta$: your candidate reconstructed image
+- $RMSE(\cdot; W)$: voxel-wise root mean squared error computed in region $W$ **with respect to the reference $r$**
+- $MEAN(\cdot; R_i)$: mean for region $R_i$
+- thresholds ($0.1$, $0.05$, $0.01$, etc) are yet to be finalised
 
 ## Reference algorithm
 
@@ -164,13 +151,13 @@ As our reference algorithm we use a modified version of BSREM (Block-sequential 
 
 ## Example submission
 
-To help you get started we have already created an example [submission](https://github.com/SyneRBI/PETRIC/blob/main/main.py). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC. 
+To help you get started we have already created an example [submission](https://github.com/SyneRBI/PETRIC/blob/main/main.py). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC.
 Check our [page with more information on the software available](Further-information-on-SIRF-and-PET-image-reconstruction).
 
 ## Support
 - Please regularly check [[this page with current status and updates | Recent-Updates]].
 - If you have SIRF or PETRIC questions, you could join our Discord server ([invitation link](https://discord.gg/kCBjPrHZzH)).
-- For problems with our set-up, please create an "Issue" on https://github.com/SyneRBI/PETRIC/issues. 
+- For problems with our set-up, please create an "Issue" on https://github.com/SyneRBI/PETRIC/issues.
 
 ## Summary
 
