@@ -20,6 +20,10 @@ In this Challenge, settings for "span" (or axial compression), view or TOF mashi
 
 You have to use `sirf.STIR.CudaRelativeDifferencePrior` (if your test system doesn't have CUDA, you can use `sirf.STIR.RelativeDifferencePrior` instead, with equivalent results). Parameters of the prior are fixed (use `data = get_data()` and `data.prior`). You can check the details in `petric.py`.
 
+### Leaderboard plots of objective function
+
+See https://github.com/SyneRBI/PETRIC/issues/85
+
 ## Image sizes etc
 
 These are fixed by the provided `OSEM_image.hv`. It would normally be the standard as used by the vendor recon. In some cases, we cropped the image a bit  to avoid too many zeroes.
