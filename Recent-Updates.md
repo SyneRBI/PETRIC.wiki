@@ -15,3 +15,6 @@ Here you find the recent updates of our challenge:
 * `petric.QualityMetrics` implement the metrics as a callback. These are now added to the leaderboard.
 * `edge-gpu` image now has a CUDA version of RelativeDifferencePrior (previous version was using the CPU version, which is a lot slower).
 * `petric.get_data` now returns VOIs, and uses the CUDA RelativeDifferencePrior if it's available.
+
+### August 21
+* corrected RDP formula on the wiki: add a factor 1/2 ([issue 87](https://github.com/SyneRBI/PETRIC/issues/87))
