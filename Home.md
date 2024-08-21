@@ -101,7 +101,7 @@ are guaranteed to be (strictly) positive ($a_{i} > 0$).
 The smoothed Relative Difference Prior is given by:
 
 $$
-R\left( \mathbf{x} \right) = \sum_{i = 1}^{N}{\sum_{j \in N_{i}}^{}{w_{ij}\kappa_{i}\kappa_{j}\frac{\left( x_{i} - x_{j} \right)^{2}}{x_{i} + x_{j} + \gamma\left| x_{i} - x_{j} \right| + \epsilon}}}
+R\left( \mathbf{x} \right) = \frac{1}{2}\sum_{i = 1}^{N}{\sum_{j \in N_{i}}^{}{w_{ij}\kappa_{i}\kappa_{j}\frac{\left( x_{i} - x_{j} \right)^{2}}{x_{i} + x_{j} + \gamma\left| x_{i} - x_{j} \right| + \epsilon}}}
 $$
 
 with
@@ -120,8 +120,7 @@ with
 
 - $\gamma$ an edge-preservation parameter (here taken as 2),
 
-- $\epsilon$ a small number to ensure smoothness (here predetermined
-  from an initial OSEM reconstruction)
+- $\epsilon$ a small number to ensure smoothness (here predetermined from an initial OSEM reconstruction)
 
 ## Metrics and thresholds
 
