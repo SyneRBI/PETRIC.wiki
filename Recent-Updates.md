@@ -18,3 +18,7 @@ Here you find the recent updates of our challenge:
 
 ### August 21
 * corrected RDP formula on the wiki: add a factor 1/2 ([issue 87](https://github.com/SyneRBI/PETRIC/issues/87))
+
+### August 23
+* added Siemens mMR ACR data on https://petric.tomography.stfc.ac.uk/data/Siemens_mMR_ACR/, see [SIRF_data_preparation/Siemens_mMR_ACR](https://github.com/SyneRBI/PETRIC/tree/main/SIRF_data_preparation/Siemens_mMR_ACR) and [PR #88](https://github.com/SyneRBI/PETRIC/pull/88).
+* other preparation scripts have now been moved into separate directories as well.
