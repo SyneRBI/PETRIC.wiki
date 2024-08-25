@@ -22,3 +22,4 @@ Here you find the recent updates of our challenge:
 ### August 23
 * added Siemens mMR ACR data on https://petric.tomography.stfc.ac.uk/data/Siemens_mMR_ACR/, see [SIRF_data_preparation/Siemens_mMR_ACR](https://github.com/SyneRBI/PETRIC/tree/main/SIRF_data_preparation/Siemens_mMR_ACR) and [PR #88](https://github.com/SyneRBI/PETRIC/pull/88).
 * other preparation scripts have now been moved into separate directories as well.
+* updated Wiki with new (and harder) metric thresholds, see https://github.com/SyneRBI/PETRIC/wiki#metrics-and-thresholds
