@@ -131,18 +131,17 @@ Each dataset contains:
 - $B$: background VOI
 - $R_i$: one or more VOIs (“tumours”, “spheres”, “white/grey matter”, etc.)
 
-metric calculations:
+metric calculations (thresholds updated 25 August)
 
-- whole object RMSE: $\frac{RMSE(\theta; W)}{MEAN(r; B)} < 0.1$
-- background RMSE: $\frac{RMSE(\theta; B)}{MEAN(r; B)} < 0.05$
-- VOI AEM (absolute error of the mean): $\frac{\left|MEAN(\theta; R_i) - MEAN(r; R_i)\right|}{MEAN(r; B)} < 0.01$
+- whole object RMSE: $\frac{RMSE(\theta; W)}{MEAN(r; B)} < 0.01$
+- background RMSE: $\frac{RMSE(\theta; B)}{MEAN(r; B)} < 0.01$
+- VOI AEM (absolute error of the mean): $\frac{\left|MEAN(\theta; R_i) - MEAN(r; R_i)\right|}{MEAN(r; B)} < 0.005$
 
 where:
 
 - $\theta$: your candidate reconstructed image
 - $RMSE(\cdot; W)$: voxel-wise root mean squared error computed in region $W$ **with respect to the reference $r$**
 - $MEAN(\cdot; R_i)$: mean for region $R_i$
-- thresholds ($0.1$, $0.05$, $0.01$, etc) are yet to be finalised
 
 ## Reference algorithm
 
