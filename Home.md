@@ -24,7 +24,6 @@ In addition, the highest ranked 3 teams that provide an open-source solution wil
 
 At the start of the challenge, we will provide example data of a small set of phantoms for participants to use for the development of their methods (we will aim for 3 different types of phantoms from 2-3 scanners). The data used for the actual competition and scoring of the different algorithms will be acquired after the end of the challenge at different sites including both Siemens and GE clinical scanners. This minimizes the bias towards a certain vendor or scanner model. In addition, this ensures that also groups involved in the organisation of the challenge can participate because at the time of the challenge, nobody has access to the final ground truth data. **We welcome sites to provide acquired raw data for the final testing** (together with Regions of Interest) in order to enlarge the database, see the [[dedicated page with more information | Information-for-contributors-of-phantom-data-for-PETRIC]]. All phantom data will be made publicly available after the challenge. Participants are free to test their algorithms on additional datasets, for instance those available at the [Zenodo SyneRBI Community](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest). Due to difficulties with organising data sharing agreements, we will not include patient data in the current challenge.
 
-
 ### Timeline
 
 <!-- TODO: "exact time TBC" -->
@@ -61,7 +60,9 @@ Your repository must contain a README.md file with at least the following sectio
 
 The repository must contain a `main.py` file containing a `class Submission` which inherits from the CIL `Algorithm` class (as provided in the example script) such that we apply your algorithm automatically to given data sets.
 
-During the challenge, your code will be used via GitHub Actions to evaluate its performance according to our metrics. These results will be posted on a public leaderboard. This also allows you to troubleshoot your code. If you discover problems with our set-up, please create an "Issue" on https://github.com/SyneRBI/PETRIC/issues. For the final evaluation, we will consider only the latest commit on each branch of your repository.
+During the challenge, your code will be used via GitHub Actions to evaluate its performance according to our metrics. These results will be posted on the public [leaderboard]. This also allows you to troubleshoot your code. If you discover problems with our set-up, please create an "Issue" on https://github.com/SyneRBI/PETRIC/issues. For the final evaluation, we will consider only the latest commit on each branch of your repository.
+
+[leaderboard]: https://petric.tomography.stfc.ac.uk/leaderboard
 
 ### Computational Resources
 
@@ -131,11 +132,13 @@ Each dataset contains:
 - $B$: background VOI
 - $R_i$: one or more VOIs (“tumours”, “spheres”, “white/grey matter”, etc.)
 
-metric calculations (thresholds updated 25 August)
+metric calculations (thresholds updated 25 August):
 
-- whole object RMSE: $\frac{RMSE(\theta; W)}{MEAN(r; B)} < 0.01$
-- background RMSE: $\frac{RMSE(\theta; B)}{MEAN(r; B)} < 0.01$
-- VOI AEM (absolute error of the mean): $\frac{\left|MEAN(\theta; R_i) - MEAN(r; R_i)\right|}{MEAN(r; B)} < 0.005$
+[leaderboard] metric name | calculation & threshold
+--|--
+whole object RMSE | $\frac{RMSE(\theta; W)}{MEAN(r; B)} < 0.01$
+background RMSE | $\frac{RMSE(\theta; B)}{MEAN(r; B)} < 0.01$
+VOI AEM (absolute error of the mean) | $\frac{\left\|MEAN(\theta; R_i) - MEAN(r; R_i)\right\|}{MEAN(r; B)} < 0.005$
 
 where:
 
