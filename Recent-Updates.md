@@ -23,3 +23,6 @@ Here you find the recent updates of our challenge:
 * added Siemens mMR ACR data on https://petric.tomography.stfc.ac.uk/data/Siemens_mMR_ACR/, see [SIRF_data_preparation/Siemens_mMR_ACR](https://github.com/SyneRBI/PETRIC/tree/main/SIRF_data_preparation/Siemens_mMR_ACR) and [PR #88](https://github.com/SyneRBI/PETRIC/pull/88).
 * other preparation scripts have now been moved into separate directories as well.
 * updated Wiki with new (and harder) metric thresholds, see https://github.com/SyneRBI/PETRIC/wiki#metrics-and-thresholds
+
+### September 3
+* We have identified a lower precision issue with the calculation of the *value* of the RDP: it is returned to Python at `float` precision as opposed to `double`. This could affect algorithms which do line searches (when close to convergence). The gradient of the RDP is not affected. Please let us know if this is a problem for you and we can fix the underlying SIRF issue. See https://github.com/SyneRBI/PETRIC/issues/100 for more details.
