@@ -26,3 +26,7 @@ Here you find the recent updates of our challenge:
 
 ### September 3
 * We have identified a lower precision issue with the calculation of the *value* of the RDP: it is returned to Python at `float` precision as opposed to `double`. This could affect algorithms which do line searches (when close to convergence). The gradient of the RDP is not affected. Please let us know if this is a problem for you and we can fix the underlying SIRF issue. See https://github.com/SyneRBI/PETRIC/issues/100 for more details.
+
+### September 9
+* added Mediso AnyScan NEMA IQ data on https://petric.tomography.stfc.ac.uk/data/Mediso_NEMA_IQ/, see  [SIRF_data_preparation/Mediso_NEMA_IQ](https://github.com/SyneRBI/PETRIC/tree/main/SIRF_data_preparation/Mediso_NEMA_IQ) and [PR #102](https://github.com/SyneRBI/PETRIC/pull/102).
+(`README.md` is currently incomplete, hence no .zip file yet)
