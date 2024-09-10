@@ -12,7 +12,7 @@ In the spirit of open science, all competitors who want to win cash prizes must 
 
 ### Awards
 
-The 3 teams that obtain the highest ranking will present their contributions at a workshop on Advanced Image Reconstruction Algorithms to be held in conjunction with the [IEEE MIC 2024](https://nssmic.ieee.org/2024/). Travel and subsistence will be covered for up to 2 participants per winning team. Online participation to the workshop will be possible. More information can be found here [PET Rapid Image Reconstruction Challenge](https://www.ccpsynerbi.ac.uk/events/petric/).
+The 3 teams that obtain the highest ranking will present their contributions at a workshop on Advanced Image Reconstruction Algorithms to be held in conjunction with the [IEEE MIC 2024](https://nssmic.ieee.org/2024/). Travel and subsistence will be covered for up to 2 participants per winning team. Online participation to the workshop will be possible. More information can be found here [PETRIC Workshop and Award Ceremony](https://www.ccpsynerbi.ac.uk/events/petric-workshop-and-award-ceremony/).
 
 In addition, the highest ranked 3 teams that provide an open-source solution will get a monetary award for the whole group:
 
@@ -31,7 +31,7 @@ At the start of the challenge, we will provide example data of a small set of ph
 - Finish: PETRIC closes on 30 September 2024 23:59 (GMT). Only submissions that fulfil the requirements listed below will be accepted.
 - Last date to make repository open access to qualify for monetary award: 14 October 2024 23:59 (GMT).
 - Announcement of final ranking: 15 October 2024.
-- [Workshop on PET Rapid Image Reconstruction](https://www.ccpsynerbi.ac.uk/events/petric/) ([Official workshop site @ IEEE MIC 2024](https://nssmic.ieee.org/2024/program/#workshops)): 2 November 2024
+- [PETRIC Workshop and Award Ceremony](https://www.ccpsynerbi.ac.uk/events/petric-workshop-and-award-ceremony/) ([Official workshop site @ IEEE MIC 2024](https://nssmic.ieee.org/2024/program/#workshops)): 2 November 2024
 
 ### Spirit of the competition
 
