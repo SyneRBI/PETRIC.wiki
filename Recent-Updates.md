@@ -30,3 +30,6 @@ Here you find the recent updates of our challenge:
 ### September 9
 * added Mediso AnyScan NEMA IQ data on https://petric.tomography.stfc.ac.uk/data/Mediso_NEMA_IQ/, see  [SIRF_data_preparation/Mediso_NEMA_IQ](https://github.com/SyneRBI/PETRIC/tree/main/SIRF_data_preparation/Mediso_NEMA_IQ) and [PR #102](https://github.com/SyneRBI/PETRIC/pull/102).
 (`README.md` is currently incomplete, hence no .zip file yet)
+
+### September 10
+* Mediso AnyScan NEMA IQ data now complete and zip file available
