@@ -33,3 +33,8 @@ Here you find the recent updates of our challenge:
 
 ### September 10
 * Mediso AnyScan NEMA IQ data now complete and zip file available
+
+### September 21
+* Siemens mMR NEMA IQ data (low counts) on https://petric.tomography.stfc.ac.uk/data/Siemens_mMR_NEMA_IQ_lowcounts/. 
+This dataset uses the same list-mode data as the other mMR NEMA IQ data, but was unlisted with one fifth of the duration. VOIs are the same.
+To get reasonable images, the penalisation_factor was changed from the default 1/700 (see the .txt file). See also [PR #108](https://github.com/SyneRBI/PETRIC/pull/108).
