@@ -38,3 +38,6 @@ Here you find the recent updates of our challenge:
 * Siemens mMR NEMA IQ data (low counts) on https://petric.tomography.stfc.ac.uk/data/Siemens_mMR_NEMA_IQ_lowcounts/. 
 This dataset uses the same list-mode data as the other mMR NEMA IQ data, but was unlisted with one fifth of the duration. VOIs are the same.
 To get reasonable images, the penalisation_factor was changed from the default 1/700 (see the .txt file). See also [PR #108](https://github.com/SyneRBI/PETRIC/pull/108).
+
+### September 25
+* A Torso dataset from a GE Discovery MI 3 ring system is now available on https://petric.tomography.stfc.ac.uk/data/GE_DMI3_Torso/. See also [PR #111](https://github.com/SyneRBI/PETRIC/pull/111). It's TOF data, but restricted to direct sinograms only due to data-sizes etc. 
