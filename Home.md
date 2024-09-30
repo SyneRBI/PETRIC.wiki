@@ -49,18 +49,21 @@ We will provide an example repository on GitHub with an implementation of a (mod
 
 ### Submission via GitHub
 
-The code must be in Python 3.11, using SIRF. We will provide a private repository for each team which will be used to share the code with us and can store data to be used by the algorithm.
+The code MUST run on Python 3.10 using SIRF. We will provide a private template repository for each team to work on.
 
-The teams can submit maximum 3 reconstruction algorithms to the challenge; however, all algorithms must be in a single repository (e.g. on separate branches).
+> [!NOTE]
+> Teams can submit up to 3 reconstruction algorithms to the challenge (on separate tags).
 
-Your repository must contain a README.md file with at least the following sections:
+Each tag in your repository must contain:
 
-- Authors, institution, location.
-- Brief description of your algorithm and a link to the webpage of the competition.
+- a `main.py` file containing:
+  + `class Submission` which inherits from the CIL `class Algorithm` (see the scripts)
+  + `submission_callbacks: list` (which could be an empty list)
+- a `README.md` file with at least the following sections:
+  + Author(s) & affiliation(s)
+  + Brief description of your algorithm.
 
-The repository must contain a `main.py` file containing a `class Submission` which inherits from the CIL `Algorithm` class (as provided in the example script) such that we apply your algorithm automatically to given data sets.
-
-During the challenge, your code will be used via GitHub Actions to evaluate its performance according to our metrics. These results will be posted on the public [leaderboard]. This also allows you to troubleshoot your code. If you discover problems with our set-up, please create an "Issue" on https://github.com/SyneRBI/PETRIC/issues. For the final evaluation, we will consider only the latest commit on each branch of your repository.
+During the challenge, your pushed code will be automatically run and results will be posted on the public [leaderboard]. This also allows you to troubleshoot your code. If you discover problems with our set-up, please [create an "Issue"](https://github.com/SyneRBI/PETRIC/issues)
 
 [leaderboard]: https://petric.tomography.stfc.ac.uk/leaderboard
 
