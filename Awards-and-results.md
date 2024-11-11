@@ -18,7 +18,7 @@ Huge congratulations to the following teams:
 <a href="https://github.com/SyneRBI/PETRIC-SOS">SOS PETRIC contribution</a>
 </p>
 
-More information is on the [PETRIC leaderboard](https://petric.tomography.stfc.ac.uk/leaderboard).
+More information is on the [PETRIC leaderboard](https://petric.tomography.stfc.ac.uk/leaderboard) and the [[Home page for PETRIC|Home]].
 
 ## Acknowledgements
 
