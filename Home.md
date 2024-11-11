@@ -6,7 +6,7 @@
 
 ## Awards and results
 
-PETRIC has now concluded. Please check our [[dedicated page|awards-and-result]] for the results!
+PETRIC has now concluded. Please check our [[dedicated page|awards-and-results]] for the results!
 
 ## Overall description
 
