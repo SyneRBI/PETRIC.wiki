@@ -4,9 +4,13 @@
 >
 > Technical support (CoSeC, UKRI STFC): Casper da Costa-Luis, Edoardo Pasca
 
+
+
 ## Awards and results
 
 PETRIC has now concluded. Please check our [[dedicated page|awards-and-results]] for the results!
+
+Recordings of the PETRIC workshop are available on [https://www.ccpsynerbi.ac.uk/petric-workshop](https://www.ccpsynerbi.ac.uk/petric-workshop)
 
 ## Overall description
 
