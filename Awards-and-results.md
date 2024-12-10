@@ -1,4 +1,7 @@
 # PETRIC Awards
+
+Recordings of the PETRIC workshop are available on [https://www.ccpsynerbi.ac.uk/petric-workshop](https://www.ccpsynerbi.ac.uk/petric-workshop)
+
 Huge congratulations to the following teams:
 
 ## First place: Team MaGeZ
