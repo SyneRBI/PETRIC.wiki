@@ -1,4 +1,4 @@
-# PETRIC: PET Rapid Image reconstruction Challenge
+# PETRIC: PET Rapid Image Reconstruction Challenge
 
 > Main organisers: Charalampos Tsoumpas (RU Groningen), Christoph Kolbitsch (PTB), Matthias Ehrhardt (U Bath), Kris Thielemans (UCL)
 >
